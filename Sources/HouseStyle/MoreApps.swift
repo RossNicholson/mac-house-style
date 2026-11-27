@@ -29,7 +29,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .brewDock: return "Homebrew in your menu bar"
         case .clawdBar: return "Claude Code usage at a glance"
         case .mopUp: return "Clean up and tune up your Mac"
-        case .keyBar: return "API keys for Claude Code, in the Keychain"
+        case .keyBar: return "API keys and passwords for Claude Code, in the Keychain"
         case .repoRadar: return "Repos with work you haven't pushed"
         case .macPing: return "Ping lots of hosts at once"
         }
