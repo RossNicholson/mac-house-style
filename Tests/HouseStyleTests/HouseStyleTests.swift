@@ -21,8 +21,8 @@ import Testing
 
 @Test func moreAppsLeaveOutTheCurrentApp() {
     let others = HouseMacApp.others(than: "clawdbar", hidingInstalled: false)
-    #expect(others == [.brewDock, .mopUp, .keyBar, .repoRadar, .macPing])
-    #expect(HouseMacApp.allCases.allSatisfy { HouseMacApp.others(than: $0.repo, hidingInstalled: false).count == 5 })
+    #expect(others == [.brewDock, .mopUp, .keyBar, .repoRadar, .macPing, .taurine])
+    #expect(HouseMacApp.allCases.allSatisfy { HouseMacApp.others(than: $0.repo, hidingInstalled: false).count == 6 })
 }
 
 @Test func appIconsAreBundled() {

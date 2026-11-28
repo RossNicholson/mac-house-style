@@ -2,8 +2,8 @@
 
 The shared look and menu bar plumbing for Ross Nicholson's Mac apps:
 [BrewDock](https://github.com/RossNicholson/brewdock), [ClawdBar](https://github.com/RossNicholson/clawdbar),
-[Mop Up](https://github.com/RossNicholson/mop-up), [KeyBar](https://github.com/RossNicholson/keybar), [Repo Radar](https://github.com/RossNicholson/reporadar)
-and [MacPing](https://github.com/RossNicholson/macping).
+[Mop Up](https://github.com/RossNicholson/mop-up), [KeyBar](https://github.com/RossNicholson/keybar), [Repo Radar](https://github.com/RossNicholson/reporadar),
+[MacPing](https://github.com/RossNicholson/macping) and [Taurine](https://github.com/RossNicholson/taurine).
 
 It's compiled into each app, so every app is complete on its own. Someone with
 just one of the apps needs nothing else.

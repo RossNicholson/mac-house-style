@@ -10,6 +10,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
     case keyBar
     case repoRadar
     case macPing
+    case taurine
 
     public var id: String { rawValue }
 
@@ -21,6 +22,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return "KeyBar"
         case .repoRadar: return "Repo Radar"
         case .macPing: return "MacPing"
+        case .taurine: return "Taurine"
         }
     }
 
@@ -32,6 +34,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return "API keys and passwords for Claude Code, in the Keychain"
         case .repoRadar: return "Repos with work you haven't pushed"
         case .macPing: return "Ping lots of hosts at once"
+        case .taurine: return "Keep your Mac awake"
         }
     }
 
@@ -44,6 +47,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return "keybar"
         case .repoRadar: return "reporadar"
         case .macPing: return "macping"
+        case .taurine: return "taurine"
         }
     }
 
@@ -55,6 +59,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return "com.rossnicholson.KeyBar"
         case .repoRadar: return "com.rossnicholson.RepoRadar"
         case .macPing: return "com.rossnicholson.MacPing"
+        case .taurine: return "com.rossnicholson.Taurine"
         }
     }
 
@@ -67,6 +72,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return URL(string: "https://rossnicholson.dev/keybar")!
         case .repoRadar: return URL(string: "https://rossnicholson.dev/reporadar")!
         case .macPing: return URL(string: "https://rossnicholson.dev/macping")!
+        case .taurine: return URL(string: "https://rossnicholson.dev/taurine")!
         }
     }
 
@@ -78,6 +84,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .keyBar: return "keybar"
         case .repoRadar: return "reporadar"
         case .macPing: return "macping"
+        case .taurine: return "taurine"
         }
     }
 
