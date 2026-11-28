@@ -88,9 +88,8 @@ public struct SettingToggle<Below: View>: View {
             Toggle(isOn: $isOn) {
                 SettingLabel(title: title, detail: detail)
             }
-            .toggleStyle(.switch)
+            .toggleStyle(.houseSwitch)
             .controlSize(.small)
-            .tint(AppColors.toggle)
             below
         }
         .padding(12)

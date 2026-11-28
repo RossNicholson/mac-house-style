@@ -12,7 +12,7 @@ public enum Snapshot {
                               backing: .buffered, defer: false)
         window.appearance = NSAppearance(named: dark ? .darkAqua : .aqua)
         if transparent { window.backgroundColor = .clear; window.isOpaque = false }
-        let host = NSHostingView(rootView: view)
+        let host = NSHostingView(rootView: view.environment(\.houseSnapshot, true))
         host.frame = NSRect(origin: .zero, size: size)
         window.contentView = host
         window.orderFrontRegardless()
