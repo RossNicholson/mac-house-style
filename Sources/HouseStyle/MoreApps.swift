@@ -11,6 +11,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
     case repoRadar
     case macPing
     case taurine
+    case drMac
 
     public var id: String { rawValue }
 
@@ -23,6 +24,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return "Repo Radar"
         case .macPing: return "MacPing"
         case .taurine: return "Taurine"
+        case .drMac: return "Dr. Mac"
         }
     }
 
@@ -35,6 +37,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return "Repos with work you haven't pushed"
         case .macPing: return "Ping lots of hosts at once"
         case .taurine: return "Keep your Mac awake"
+        case .drMac: return "Check your Mac for viruses"
         }
     }
 
@@ -48,6 +51,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return "reporadar"
         case .macPing: return "macping"
         case .taurine: return "taurine"
+        case .drMac: return "dr-mac"
         }
     }
 
@@ -60,6 +64,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return "com.rossnicholson.RepoRadar"
         case .macPing: return "com.rossnicholson.MacPing"
         case .taurine: return "com.rossnicholson.Taurine"
+        case .drMac: return "com.rossnicholson.DrMac"
         }
     }
 
@@ -73,6 +78,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return URL(string: "https://rossnicholson.dev/reporadar")!
         case .macPing: return URL(string: "https://rossnicholson.dev/macping")!
         case .taurine: return URL(string: "https://rossnicholson.dev/taurine")!
+        case .drMac: return URL(string: "https://rossnicholson.dev/drmac")!
         }
     }
 
@@ -85,6 +91,7 @@ public enum HouseMacApp: String, CaseIterable, Identifiable, Sendable {
         case .repoRadar: return "reporadar"
         case .macPing: return "macping"
         case .taurine: return "taurine"
+        case .drMac: return "drmac"
         }
     }
 
